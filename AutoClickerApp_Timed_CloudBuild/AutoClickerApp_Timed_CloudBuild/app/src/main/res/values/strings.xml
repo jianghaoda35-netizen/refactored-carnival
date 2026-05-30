@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">定时连点器</string>
+    <string name="accessibility_label">定时连点器服务</string>
+    <string name="accessibility_desc">通过无障碍服务在用户指定位置和指定时间段内执行连续点击。</string>
+</resources>
